@@ -54,7 +54,7 @@ fun NavManager(bioVM: BiometricoViewModel) {
                         context.dataStore.edit { prefs ->
                             prefs[ONBOARDING_KEY] = true
                         }
-                        bioVM.precargarDatosIniciales() // <-- Inserta los 5 registros de prueba en Room
+                        bioVM.precargarDatosIniciales()
                         navController.navigate("Home") {
                             popUpTo("OnBoarding") { inclusive = true }
                         }

@@ -36,7 +36,6 @@ fun HomeView(navController: NavController, bioVM: BiometricoViewModel) {
                 colors = TopAppBarDefaults.topAppBarColors(
                     containerColor = DashboardBlack
                 ),
-                // Ícono de Umbrella en la esquina superior derecha del Dashboard
                 actions = {
                     Image(
                         painter = painterResource(id = R.drawable.umbrella_logo),
